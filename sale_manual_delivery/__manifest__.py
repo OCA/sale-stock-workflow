@@ -6,7 +6,7 @@
     "author": "Camptocamp SA, Odoo Community Association (OCA)",
     "license": "AGPL-3",
     "version": "19.0.1.0.0",
-    "website": "https://github.com/OCA/sale-workflow",
+    "website": "https://github.com/OCA/sale-stock-workflow",
     "summary": "Create your deliveries manually",
     "depends": [
         "stock_delivery",
